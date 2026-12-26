@@ -52,5 +52,3 @@ My public repositories span Apex, HTML, JavaScript, Python, Shell and TypeScript
 <a href="https://hemadharshini.me/"><img src="end.svg" width="100%" alt="Connect with Hemadharshini M"/></a>
 
 <p align="center"><a href="https://www.linkedin.com/in/hema-dharshini07/"><img src="link0.svg" width="23%" alt="LinkedIn"/></a> <a href="https://hemadharshini.me/resume.pdf"><img src="link1.svg" width="23%" alt="Resume"/></a> <a href="https://hemadharshini.me/"><img src="link2.svg" width="23%" alt="Portfolio"/></a> <a href="https://github.com/hema772?tab=repositories"><img src="link3.svg" width="23%" alt="GitHub"/></a> </p>
-
-<sub>Profile layout inspired by <a href="https://github.com/Sagargupta16">Sagar Gupta</a>.</sub>
