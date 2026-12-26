@@ -2,9 +2,9 @@
 
 <p align="center"><a href="https://www.linkedin.com/in/hema-dharshini07/"><img src="link0.svg" width="23%" alt="LinkedIn"/></a> <a href="https://hemadharshini.me/resume.pdf"><img src="link1.svg" width="23%" alt="Resume"/></a> <a href="https://hemadharshini.me/"><img src="link2.svg" width="23%" alt="Portfolio"/></a> <a href="https://github.com/hema772?tab=repositories"><img src="link3.svg" width="23%" alt="GitHub"/></a> </p>
 
-Hi, I’m Hema. I study computer science at Arifa Institute of Technology and build web applications with Django. I’m especially interested in what happens after a feature is ready. How do you roll it out safely, tell whether it works and recover if something goes wrong?
+Hi, I’m Hema, an AWS Student Builder Lead focused on cloud engineering. I work with Amazon EC2, S3, IAM and VPC to run applications, manage storage and control access to cloud resources.
 
-My AWS project explores those questions with two environments. One serves users while the other runs the new version. Health checks help decide when to move traffic and when to roll back.
+I’m especially interested in keeping applications available during updates. In my AWS blue-green deployment project, I used automated health checks to decide when to shift traffic to a new version and when to roll back. I also built a private cloud storage system with Docker Compose and FileCloud.
 
 <b>I’m open to cloud engineering and full-stack development roles.</b>
 
